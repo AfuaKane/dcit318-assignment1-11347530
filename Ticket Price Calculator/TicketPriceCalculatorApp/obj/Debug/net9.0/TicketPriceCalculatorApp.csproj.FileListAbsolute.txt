@@ -1,0 +1,14 @@
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\Ticket Price Calculator\TicketPriceCalculatorApp\bin\Debug\net9.0\TicketPriceCalculatorApp.exe
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\Ticket Price Calculator\TicketPriceCalculatorApp\bin\Debug\net9.0\TicketPriceCalculatorApp.deps.json
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\Ticket Price Calculator\TicketPriceCalculatorApp\bin\Debug\net9.0\TicketPriceCalculatorApp.runtimeconfig.json
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\Ticket Price Calculator\TicketPriceCalculatorApp\bin\Debug\net9.0\TicketPriceCalculatorApp.dll
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\Ticket Price Calculator\TicketPriceCalculatorApp\bin\Debug\net9.0\TicketPriceCalculatorApp.pdb
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\Ticket Price Calculator\TicketPriceCalculatorApp\obj\Debug\net9.0\TicketPriceCalculatorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\Ticket Price Calculator\TicketPriceCalculatorApp\obj\Debug\net9.0\TicketPriceCalculatorApp.AssemblyInfoInputs.cache
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\Ticket Price Calculator\TicketPriceCalculatorApp\obj\Debug\net9.0\TicketPriceCalculatorApp.AssemblyInfo.cs
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\Ticket Price Calculator\TicketPriceCalculatorApp\obj\Debug\net9.0\TicketPriceCalculatorApp.csproj.CoreCompileInputs.cache
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\Ticket Price Calculator\TicketPriceCalculatorApp\obj\Debug\net9.0\TicketPriceCalculatorApp.dll
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\Ticket Price Calculator\TicketPriceCalculatorApp\obj\Debug\net9.0\refint\TicketPriceCalculatorApp.dll
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\Ticket Price Calculator\TicketPriceCalculatorApp\obj\Debug\net9.0\TicketPriceCalculatorApp.pdb
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\Ticket Price Calculator\TicketPriceCalculatorApp\obj\Debug\net9.0\TicketPriceCalculatorApp.genruntimeconfig.cache
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\Ticket Price Calculator\TicketPriceCalculatorApp\obj\Debug\net9.0\ref\TicketPriceCalculatorApp.dll
