@@ -1,0 +1,14 @@
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\TriangleIdentifier\TriangleIdentifierApp\bin\Debug\net9.0\TriangleIdentifierApp.exe
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\TriangleIdentifier\TriangleIdentifierApp\bin\Debug\net9.0\TriangleIdentifierApp.deps.json
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\TriangleIdentifier\TriangleIdentifierApp\bin\Debug\net9.0\TriangleIdentifierApp.runtimeconfig.json
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\TriangleIdentifier\TriangleIdentifierApp\bin\Debug\net9.0\TriangleIdentifierApp.dll
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\TriangleIdentifier\TriangleIdentifierApp\bin\Debug\net9.0\TriangleIdentifierApp.pdb
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\TriangleIdentifier\TriangleIdentifierApp\obj\Debug\net9.0\TriangleIdentifierApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\TriangleIdentifier\TriangleIdentifierApp\obj\Debug\net9.0\TriangleIdentifierApp.AssemblyInfoInputs.cache
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\TriangleIdentifier\TriangleIdentifierApp\obj\Debug\net9.0\TriangleIdentifierApp.AssemblyInfo.cs
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\TriangleIdentifier\TriangleIdentifierApp\obj\Debug\net9.0\TriangleIdentifierApp.csproj.CoreCompileInputs.cache
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\TriangleIdentifier\TriangleIdentifierApp\obj\Debug\net9.0\TriangleIdentifierApp.dll
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\TriangleIdentifier\TriangleIdentifierApp\obj\Debug\net9.0\refint\TriangleIdentifierApp.dll
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\TriangleIdentifier\TriangleIdentifierApp\obj\Debug\net9.0\TriangleIdentifierApp.pdb
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\TriangleIdentifier\TriangleIdentifierApp\obj\Debug\net9.0\TriangleIdentifierApp.genruntimeconfig.cache
+C:\Users\Gladys\OneDrive\Desktop\programming two assignment\TriangleIdentifier\TriangleIdentifierApp\obj\Debug\net9.0\ref\TriangleIdentifierApp.dll

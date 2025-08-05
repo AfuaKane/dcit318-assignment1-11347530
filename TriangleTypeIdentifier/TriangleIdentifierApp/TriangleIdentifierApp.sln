@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TriangleIdentifierApp", "TriangleIdentifierApp.csproj", "{FC2476B9-6D8B-E5E3-7EA3-36AA19DDA146}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC2476B9-6D8B-E5E3-7EA3-36AA19DDA146}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC2476B9-6D8B-E5E3-7EA3-36AA19DDA146}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC2476B9-6D8B-E5E3-7EA3-36AA19DDA146}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC2476B9-6D8B-E5E3-7EA3-36AA19DDA146}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {367F8D3A-82CE-47DB-9F61-0A9E518385C7}
+	EndGlobalSection
+EndGlobal
